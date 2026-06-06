@@ -1,0 +1,83 @@
+#topanime .card {
+  background: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* IMAGE */
+#topanime .img-block {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+#topanime .img-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BUTTON */
+#topanime .cus-btn {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: #ff3d00;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+/* CONTENT */
+#topanime .content {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+/* TITLE (IMPORTANT FIX) */
+#topanime .title {
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  line-height: 1.3;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;   /* 🔥 LIMIT TO 2 LINES */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 42px;        /* 🔥 FIX HEIGHT */
+}
+
+/* TAGS */
+#topanime .tag {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+.swiper-pagination-bullet {
+  background: #fff;
+  opacity: 0.6;
+}
+
+.swiper-pagination-bullet-active {
+  background: #ff3d00;
+  opacity: 1;
+}
+.swiper-pagination {
+    position: relative;
+    top: 120px;
+    text-align: center;
+    transition: 300ms opacity;
+    transform: translate3d(0, 0, 0);
+    z-index: 10;
+  }
